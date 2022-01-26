@@ -4,3 +4,4 @@
 * 20% Proyecto 2
 * 20% Parcial
 * 10% Ensayo - trabajos escritos
+
