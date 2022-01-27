@@ -5,3 +5,5 @@
 * 20% Parcial
 * 10% Ensayo - trabajos escritos
 
+# Syllabus
+[Syllabus](https://github.com/lufe089/POO/blob/main/Documentos/Syllabus.pdf)
