@@ -1,13 +1,17 @@
+# Sesión 3
+* Elementos de una clase:  atributos y métodos 
+* Ejercicio diseño
+* Familiaridad con diagramas de clase UML:  reconocer los elementos de un diagrama de clase 
+* Hola mundo en editor online en C++
+
 # Sesión 2 
 * Familiaridad con:  programación estructurada vs programación orientada a objetos. 
 * Familiaridad conceptos introductorios: clase | objeto  
-* Elementos de una clase:  atributos y métodos 
-* Familiaridad con diagramas de clase UML:  reconocer los elementos de un diagrama de clase 
+
 
 ## Actividades
 * ¿Qué es la programación orientada a objetos?, ¿Por qué surgió?, ¿En qué año surgió? , Explicación de al menos dos palabras nuevos. Trabajo en Parejas y luego plenaria grupal 
 * Explicación profesora de los temas a ver
-* Ejercicio diseño
 * Presentación de tarea "Ensayo" [Descripción](https://github.com/lufe089/POO/blob/main/Ejercicios/Escritura/EnunciadoEnsayo.pdf)
 
 # Sesión 1
