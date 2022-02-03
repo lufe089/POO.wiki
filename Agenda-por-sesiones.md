@@ -2,7 +2,7 @@
 * Hola mundo en editor online en C++
 
 # Sesión 4
-* Ejercicio diseño - Torres de Niza. Identificación de clases, atributos, métodos 
+* Ejercicio diseño - Torres de Niza. Identificación de clases, atributos, métodos [Documento aquí](https://github.com/lufe089/POO/blob/main/Ejercicios/Diseño/1.PracticaIdentificacionClasesObjetos.docx)
 * Familiaridad con diagramas de clase UML:  reconocer los elementos de un diagrama de clase 
 
 # Sesión 3
