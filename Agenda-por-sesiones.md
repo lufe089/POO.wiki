@@ -1,9 +1,14 @@
+#Sesión 5
+* Hola mundo en editor online en C++
+
+# Sesión 4
+* Ejercicio diseño - Torres de Niza. Identificación de clases, atributos, métodos 
+* Familiaridad con diagramas de clase UML:  reconocer los elementos de un diagrama de clase 
+
 # Sesión 3
 * Elementos de una clase:  atributos y métodos
 * Repaso de todos los conceptos fundamentales de POO. Clase, objetos, atributos y métodos -- ejercicio Minecraft 
-* Ejercicio diseño
-* Familiaridad con diagramas de clase UML:  reconocer los elementos de un diagrama de clase 
-* Hola mundo en editor online en C++
+
 
 # Sesión 2 
 * Familiaridad con:  programación estructurada vs programación orientada a objetos. 
