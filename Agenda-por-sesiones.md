@@ -1,5 +1,5 @@
 # Sesión 5
-* Hola mundo en editor online en C++
+* E
 
 # Sesión 4
 * Ejercicio diseño - Torres de Niza. Identificación de clases, atributos, métodos [Documento aquí](https://github.com/lufe089/POO/blob/main/Ejercicios/Diseño/1.PracticaIdentificacionClasesObjetos.docx)
