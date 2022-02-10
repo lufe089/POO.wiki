@@ -16,6 +16,7 @@
 * >Elaborar el makerfile del proyecto (Explicacion sobre los makefiles en panopto sesión 6)
 * >Ejecutar el makefile para verificar que no hayan errores de compilación
 * >Ejecutar el archivo resultante. Como lo llevamos hasta al momento va a ejecutar la información del main elaborado en la sesión 5
+* >CREAR CUENTA EN GITHUB
 
 # Sesión 5 - familiariadad con la codificación en C++
 ## Diseño orientado a objetos 
