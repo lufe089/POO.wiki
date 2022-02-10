@@ -1,5 +1,53 @@
-# Sesión 5
-* E
+# Sesión 6
+- Resolución dudas: 
+    * importancia y diferencia de archivos .h y .cpp
+    * Uso de operador this para diferenciar variables de instancia de variables locales y recomendaciones de uso 
+- Revisión código compañeros:
+   * Codificación de sets. 
+   * Codificación de gets
+   * Sugerencias para revisar consitencia en nombres de variables y evitar pedir datos desde las clases diferentes a la "vista"
+   * Instanciación de objetos
+- Uso de guardas en los .h para evitar redefinición de métodos. 
+- Instrucciones de compilación de múltiples archivos .cpp para generar ejecutables. Diferencias entre el flag -c y el flag -o en las instrucciones de compilación. 
+
+>### *Tarea*
+* >Configurar make para ejecutarlo (video en panotpo)
+* >Elaborar el makerfile del proyecto (Explicacion sobre los makefiles en panopto sesión 6)
+* >Ejecutar el makefile para verificar que no hayan errores de compilación
+* >Ejecutar el archivo resultante. Como lo llevamos hasta al momento va a ejecutar la información del main elaborado en la sesión 5
+
+# Sesión 5 - familiariadad con la codificación en C++
+## Diseño orientado a objetos 
+* Lectura versión 2 enunciado torres de Niza. [Disponible aquí](https://github.com/lufe089/POO/blob/main/Ejercicios/Diseño/2.%20EjercicioNiza%20-%20instanciar%20objetos%20y%20mostrar%20información.docx)
+* Diseño prelimnar e independiente en UML del diagrama de clases que pide el enunciado
+* Socialización del diagrama. Ejemplo de uno de los diagramas creados en la página dos [siguiendo este enlace](https://drive.google.com/file/d/1MJtNlZod5iyTt1J83lBrNEWZ-F7lJlFX/view)
+* Refuerzo reglas para definir diagramas de clases. 
+
+       * Clases: Inicial en mayúscula, singular.
+       * Atributos: nombre, tipo de dato. Nombre en minúscula formato camelCase
+       * Métodos. verbo+ sustantivo. 
+* Noción de encapsulamiento. Modificadores de acceso: público | privado. Público: por lo general métodos. Privado: atributos de la clase, algunas veces métodos.  En UML `+` representa público y `-` privado 
+
+## Codificación 
+### Familiariadad con C++
+* Familiariadad con visual studio code 
+* Creación de archivo main
+* Instrucciones para imprimir y leer de consola
+* Uso de librería iostream, uso de la palabra clave `using` para incluir métodos específicos para leer | imprimir | usar cadenas
+* Instrucción de compilación UN SOLO ARCHIVO en C++
+* Ejecución de código. [Código disponible aquí](https://github.com/lufe089/POO/tree/main/Ejercicios/Codificacion/TorresNiza/0.%20TorresNizaNivel0)
+
+### Codificación de las clases 
+* Explicación de sintaxis para definir clases en C++. Declaración en archivo .h: palabras clave, private, public, ubicación de puntos y comas
+* Reglas para implementar los métodos definidos en los archivos .cpp correspondientes
+* Trabajo independiente: creación de clases, declaración de métodos e implementación de método set para las clases Propietario y Propiedad.
+* Creación de función en el main para instanciar objetos: explicación de cómo instanciar objetos, asignarle los valores usando los métodos set. Caso propietario y caso propiedad. 
+
+>### *Tarea*
+* >Crear las clases .h y .cpp para las clases `Propietario, Propiedad, Administracion y Main`
+* >Implementar en `Propietario y Propiedad` los métodos set
+* >Crear en el main cuatro objetos de tipo propietario y cuatro objetos de tipo propiedad. Asignarle los valores definidos en el enunciado. 
+
 
 # Sesión 4
 * Ejercicio diseño - Torres de Niza. Identificación de clases, atributos, métodos [Documento aquí](https://github.com/lufe089/POO/blob/main/Ejercicios/Diseño/1.PracticaIdentificacionClasesObjetos.docx)
