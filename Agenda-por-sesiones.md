@@ -9,6 +9,7 @@
    * Instanciación de objetos
 - Uso de guardas en los .h para evitar redefinición de métodos. 
 - Instrucciones de compilación de múltiples archivos .cpp para generar ejecutables. Diferencias entre el flag -c y el flag -o en las instrucciones de compilación. 
+- Explicación de qué es un archivo makefile y cómo crear uno
 
 >### *Tarea*
 * >Configurar make para ejecutarlo (video en panotpo)
