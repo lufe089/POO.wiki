@@ -1,4 +1,18 @@
-# Sesión 6
+# Sesión 7 -Tema. Relaciones de asociación, agregación  - Paso de mensajes entre objetos
+- Relaciones de asociación y agregación
+- Clase Vector en C++
+- LLamado entre métodos de las clases. 
+
+>### *Tarea*
+* > Completar los métodos de administración para: `mostrarPropietariosParqueadero` y `contarPropietariosParqueadero` . Subir .zip en link habilitado en BrightSpace 
+El código fuente de referencia esta disponible aquí: https://github.com/lufe089/POO/tree/main/Ejercicios/Codificacion/TorresNiza/2.%20Torres_de_NIZA
+El diagrama UML de referencia esta disponible en esta misma carpeta 
+EN panopto (sesión 7) estan subidos los videos de apoyo:
+    * SESION 7a - Relaciones de asociación y agregación - Explica en el UML las relaciones
+    * SESION 7b - mostrarPropietario,  mostrarPropiedad, refactor Administracion. Introducción a la clase Vector de C++
+    * SESION 7C - MostrarPropietariosConParqueadero --SOLUCIÓN PARTE DE LA TAREA. Mirélo solo si tiene dudas pero inténte hacer la tarea por su cuenta primero
+
+# Sesión 6 - Tema. Compilación de múltiples archivos e instanciación de objetos
 - Resolución dudas: 
     * importancia y diferencia de archivos .h y .cpp
     * Uso de operador this para diferenciar variables de instancia de variables locales y recomendaciones de uso 
