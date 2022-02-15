@@ -10,7 +10,7 @@ El diagrama UML de referencia esta disponible en esta misma carpeta
 EN panopto (sesión 7) estan subidos los videos de apoyo:
     * SESION 7a - Relaciones de asociación y agregación - Explica en el UML las relaciones
     * SESION 7b - mostrarPropietario,  mostrarPropiedad, refactor Administracion. Introducción a la clase Vector de C++
-    * SESION 7C - MostrarPropietariosConParqueadero --SOLUCIÓN PARTE DE LA TAREA. Mirélo solo si tiene dudas pero inténte hacer la tarea por su cuenta primero
+    * SESION 7C - MostrarPropietariosConParqueadero --SOLUCIÓN PARTE DE LA TAREA. Mirélo solo si tiene dudas pero intente hacer la tarea por su cuenta primero
 
 # Sesión 6 - Tema. Compilación de múltiples archivos e instanciación de objetos
 - Resolución dudas: 
