@@ -1,6 +1,6 @@
 # Sesión 8 - Tema. Práctica de conceptos 
 - Revisión de código fuente de compañeros. TIPS.  Aprovechar las relaciones entre las clases para navegar entre los métodos
-- Ejercicio Torres de Niza parte 3 - enuncido disponible aquí: . Subir comprimido a brightspace antes el sábado 19 de febrero 8 am
+- Ejercicio Torres de Niza parte 3 - enuncido disponible aquí: https://github.com/lufe089/POO/blob/main/Ejercicios/Diseño/3.%20EjercicioNiza%20-operaciones%20sobre%20torres%20de%20Niza%20-%20adición%20de%20clases.docx. Subir comprimido a brightspace antes el sábado 19 de febrero 8 am
 - Tarea ejercicio Git y Github - Disponible aquí:  https://github.com/lufe089/POO/blob/main/Ejercicios/IngSoft/TareaGit.pdf. Fecha de entrega Jueves 24 de febrero del 2022 - Carga de link en brightspace
 
 
