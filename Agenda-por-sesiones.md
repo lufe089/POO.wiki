@@ -1,3 +1,11 @@
+# Sesión 9 - Tema
+- Revisión implementación método para calcular el cobro de la administración - Ejercicio Niza
+- Constructores y destructores: qué son, para qué sirven y tipos
+- Containers en C++: vectors, sets, lists, maps. https://en.cppreference.com/w/cpp/container - https://www.geeksforgeeks.org/containers-cpp-stl/ 
+Objetos que sirven para agrupar otros objetos. Proveen métodos para almacenar y manipular objetos con operaciones de inserción, eliminación y consulta de los elementos.  
+- Relaciones de muchos a muchos. ¿Cómo modelarlas?
+
+
 # Sesión 8 - Tema. Práctica de conceptos 
 - Revisión de código fuente de compañeros. TIPS.  Aprovechar las relaciones entre las clases para navegar entre los métodos
 - Ejercicio Torres de Niza parte 3 - enuncido disponible aquí: https://github.com/lufe089/POO/blob/main/Ejercicios/Diseño/3.%20EjercicioNiza%20-operaciones%20sobre%20torres%20de%20Niza%20-%20adición%20de%20clases.docx. Subir comprimido a brightspace antes el sábado 19 de febrero 8 am
