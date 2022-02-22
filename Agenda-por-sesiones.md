@@ -1,4 +1,4 @@
-# Sesión 9 - Tema
+# Sesión 9 - Tema Constructores | destructores  -  Containers  - Relaciones de muchos a muchos
 - Revisión implementación método para calcular el cobro de la administración - Ejercicio Niza
 - Constructores y destructores: qué son, para qué sirven y tipos
 - Containers en C++: vectors, sets, lists, maps. https://en.cppreference.com/w/cpp/container - https://www.geeksforgeeks.org/containers-cpp-stl/ 
