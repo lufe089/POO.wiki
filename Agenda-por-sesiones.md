@@ -1,9 +1,19 @@
+# Sesion 11 - Containers - Listas, sets, mapas, vectors
+- Containers en C++: vectors, sets, lists, maps. https://en.cppreference.com/w/cpp/container - https://www.geeksforgeeks.org/containers-cpp-stl/ 
+Objetos que sirven para agrupar otros objetos. Proveen métodos para almacenar y manipular objetos con operaciones de inserción, eliminación y consulta de los elementos.  
+
+# Sesión 10 -  Relaciones de muchos a muchos
+- Repaso, qué son los constsructores, para qué sirven. Ejemplo de constructor con parámetros y sin parámetros.
+- Reglas básicas de los constructores: Publicos y sin método de retorno
+- Se pueden tener tantos constructores con parámetros como se necesite
+
+-- Relaciones de muchos a muchos. ¿Cómo modelarlas?
+
 # Sesión 9 - Tema Constructores | destructores  -  Containers  - Relaciones de muchos a muchos
 - Revisión implementación método para calcular el cobro de la administración - Ejercicio Niza
 - Constructores y destructores: qué son, para qué sirven y tipos
-- Containers en C++: vectors, sets, lists, maps. https://en.cppreference.com/w/cpp/container - https://www.geeksforgeeks.org/containers-cpp-stl/ 
-Objetos que sirven para agrupar otros objetos. Proveen métodos para almacenar y manipular objetos con operaciones de inserción, eliminación y consulta de los elementos.  
-- Relaciones de muchos a muchos. ¿Cómo modelarlas?
+
+
 
 
 # Sesión 8 - Tema. Práctica de conceptos 
