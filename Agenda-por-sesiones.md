@@ -3,17 +3,25 @@
 Objetos que sirven para agrupar otros objetos. Proveen métodos para almacenar y manipular objetos con operaciones de inserción, eliminación y consulta de los elementos.  
 
 # Sesión 10 -  Relaciones de muchos a muchos
-- Repaso, qué son los constsructores, para qué sirven. Ejemplo de constructor con parámetros y sin parámetros.
-- Reglas básicas de los constructores: Publicos y sin método de retorno
-- Se pueden tener tantos constructores con parámetros como se necesite
+- Repaso, qué son los constructores, para qué sirven. Ejemplo de constructor con parámetros y sin parámetros.
+- Repaso tipos de relaciones: asociación y dependencia
+- Repaso relaciones de uno a uno
+- Repaso relaciones de uno a muchos
+- Caso relaciones de muchos a muchos -> definición de clase intermedia para resolver las relaciones
+- Ejemplo: caso estudiantes, profesores. caso propietarios y propiedades. 
+- Codificación del ejemplo de propietarios y propiedades. Ajuste de UML-> HOja 4. https://drive.google.com/file/d/1uKyTly6pnvLsX4TSfNTthTUHIbtDNFkw/view?usp=sharing
+- Código fuente. Por subir
+
 
 -- Relaciones de muchos a muchos. ¿Cómo modelarlas?
 
 # Sesión 9 - Tema Constructores | destructores  -  Containers  - Relaciones de muchos a muchos
 - Revisión implementación método para calcular el cobro de la administración - Ejercicio Niza
-- Constructores y destructores: qué son, para qué sirven y tipos
-
-
+- Constructores: qué son, para qué sirven y tipos
+   - Reglas básicas de los constructores: Publicos y sin retorno
+   - Se pueden tener tantos constructores con parámetros como se necesite
+   - El constructor es el método que se llama cuando se crea un objeto
+   - Si se crean constructores con paraémtros entonces se debe añadir un constructor por defecto ( al menos en C++)
 
 
 # Sesión 8 - Tema. Práctica de conceptos 
