@@ -2,6 +2,8 @@
 - Containers en C++: vectors, sets, lists, maps. https://en.cppreference.com/w/cpp/container - https://www.geeksforgeeks.org/containers-cpp-stl/ 
 Objetos que sirven para agrupar otros objetos. Proveen métodos para almacenar y manipular objetos con operaciones de inserción, eliminación y consulta de los elementos.  
 
+- Agregar | eliminar | buscar elementos en una colección - métodos públicos comunes para esta actividad
+
 # Sesión 10 -  Relaciones de muchos a muchos
 - Repaso, qué son los constructores, para qué sirven. Ejemplo de constructor con parámetros y sin parámetros.
 - Repaso tipos de relaciones: asociación y dependencia
