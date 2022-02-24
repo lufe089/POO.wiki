@@ -15,7 +15,7 @@ Objetos que sirven para agrupar otros objetos. Proveen métodos para almacenar y
 
 -- Relaciones de muchos a muchos. ¿Cómo modelarlas?
 
-# Sesión 9 - Tema Constructores | destructores  -  Containers  - Relaciones de muchos a muchos
+# Sesión 9 - Tema Constructores
 - Revisión implementación método para calcular el cobro de la administración - Ejercicio Niza
 - Constructores: qué son, para qué sirven y tipos
    - Reglas básicas de los constructores: Publicos y sin retorno
@@ -24,7 +24,7 @@ Objetos que sirven para agrupar otros objetos. Proveen métodos para almacenar y
    - Si se crean constructores con paraémtros entonces se debe añadir un constructor por defecto ( al menos en C++)
 
 
-# Sesión 8 - Tema. Práctica de conceptos 
+# Sesión 8 - Tema. Práctica de conceptos. Clases, atributos, métodos y paso de mensajes entre objetos
 - Revisión de código fuente de compañeros. TIPS.  Aprovechar las relaciones entre las clases para navegar entre los métodos
 - Ejercicio Torres de Niza parte 3 - enuncido disponible aquí: https://github.com/lufe089/POO/blob/main/Ejercicios/Diseño/3.%20EjercicioNiza%20-operaciones%20sobre%20torres%20de%20Niza%20-%20adición%20de%20clases.docx. Subir comprimido a brightspace antes el sábado 19 de febrero 8 am
 - Tarea ejercicio Git y Github - Disponible aquí:  https://github.com/lufe089/POO/blob/main/Ejercicios/IngSoft/TareaGit.pdf. Fecha de entrega Jueves 24 de febrero del 2022 - Carga de link en brightspace
