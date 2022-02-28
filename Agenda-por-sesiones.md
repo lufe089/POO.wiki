@@ -1,8 +1,35 @@
 # Sesion 11 - Containers - Listas, sets, mapas, vectors
+## Objetivos: 
+* Identificar los diferentes contenedore que existen implementados en C++
+* Reconocer las diferencias, ventajas y desventajas que tienen los contenedores existentes en C++
+* Usar contenedores en un caso práctico: recorrer elementos, agregar elementos, eliminar elementos
+
+## Fuente de consulta
 - Containers en C++: vectors, sets, lists, maps. https://en.cppreference.com/w/cpp/container - https://www.geeksforgeeks.org/containers-cpp-stl/ 
 Objetos que sirven para agrupar otros objetos. Proveen métodos para almacenar y manipular objetos con operaciones de inserción, eliminación y consulta de los elementos.  
 
+Info sobre iteradores: https://www.geeksforgeeks.org/iterators-c-stl/
+
+## Temas
+- Qué son los contenedores
+- Tipos de contenedores  
+  * Contenedores secuenciales: array, vector, forward list,  deque, list. 
+  * Contenedores asociativos: set, map, multiset, multimap
+  * Contenedores No ordenados: unnordered_set, unordered_map, unordered_multiset, unordered_mutimap
+  * Adaptadores : stack, queue, priority_queue
+- Iteradores:
 - Agregar | eliminar | buscar elementos en una colección - métodos públicos comunes para esta actividad
+
+### **Entregable**. 
+[  Trabajo en grupos - parejas]
+Mapa conceptual que resuma:
+* Qué son los contenedores
+* Tipos de contenedores
+* Características más importantes de cada contenedor:
+  * Cuando se recomienda
+  * Limitaciones
+  * Complejidad.
+
 
 # Sesión 10 -  Relaciones de muchos a muchos
 - Repaso, qué son los constructores, para qué sirven. Ejemplo de constructor con parámetros y sin parámetros.
