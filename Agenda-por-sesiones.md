@@ -8,7 +8,7 @@
 - Containers en C++: vectors, sets, lists, maps. https://en.cppreference.com/w/cpp/container - https://www.geeksforgeeks.org/containers-cpp-stl/ 
 Objetos que sirven para agrupar otros objetos. Proveen métodos para almacenar y manipular objetos con operaciones de inserción, eliminación y consulta de los elementos.  
 
-Info sobre iteradores: https://www.geeksforgeeks.org/iterators-c-stl/
+- Info sobre iteradores: https://www.geeksforgeeks.org/iterators-c-stl/
 
 ## Temas
 - Qué son los contenedores
