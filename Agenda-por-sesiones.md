@@ -27,7 +27,7 @@ Objetos que sirven para agrupar otros objetos. Proveen métodos para almacenar y
 ### Entregables - avances proyecto clase 3 de marzo del 2022 
 **UML y que las clases esten creadas (.h) y .cpp ( esqueletos),  y proyecto subido en github**
 
-### **Entregable -- NO lo asigné**. 
+#### **Entregable -- NO lo asigné**. 
 [  Trabajo en grupos - parejas]
 Mapa conceptual que resuma:
 * Qué son los contenedores
