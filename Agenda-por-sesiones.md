@@ -1,6 +1,7 @@
-# Sesion 11 - Containers - Listas, sets, mapas, vectors
+# Sesion 11 - Repaso GIT y Github  && Containers - Listas, sets, mapas, vectors
 ## Objetivos: 
-* Identificar los diferentes contenedore que existen implementados en C++
+* Resumir los aspectos más importantes de Git y Github
+* Identificar los diferentes contenedores que existen implementados en C++
 * Reconocer las diferencias, ventajas y desventajas que tienen los contenedores existentes en C++
 * Usar contenedores en un caso práctico: recorrer elementos, agregar elementos, eliminar elementos
 
@@ -13,6 +14,7 @@ Objetos que sirven para agrupar otros objetos. Proveen métodos para almacenar y
    * https://www.youtube.com/watch?v=SgcHcbQ0RCQ
 
 ## Temas
+- Git y Github, diferencias: add, commit, push, pull
 - Qué son los contenedores
 - Tipos de contenedores  
   * Contenedores secuenciales: array, vector, forward list,  deque, list. 
@@ -22,7 +24,10 @@ Objetos que sirven para agrupar otros objetos. Proveen métodos para almacenar y
 - Iteradores:
 - Agregar | eliminar | buscar elementos en una colección - métodos públicos comunes para esta actividad
 
-### **Entregable**. 
+### Entregables - avances proyecto clase 3 de marzo del 2022 
+**UML y que las clases esten creadas (.h) y .cpp ( esqueletos),  y proyecto subido en github**
+
+### **Entregable -- NO lo asigné**. 
 [  Trabajo en grupos - parejas]
 Mapa conceptual que resuma:
 * Qué son los contenedores
