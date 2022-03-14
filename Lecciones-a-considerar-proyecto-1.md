@@ -15,3 +15,4 @@
 * NO es necesario hacer gets y sets de todos los atributos, esto se puede hacer bajo demanda
 * Es mejor hacer cambios en el diseño que cambios en la codificación cuando el diseño ya se ha hecho
 * PropietarioPorMascota servía para resolver la relación de muchos a muchos.... Agrupaba ambos conceptos
+* No es buena idea manejar los status como cadenas. Es propenso a errores. Los enteros son mejores pero son difíciles de mantener
