@@ -16,3 +16,4 @@
 * Es mejor hacer cambios en el diseño que cambios en la codificación cuando el diseño ya se ha hecho
 * PropietarioPorMascota servía para resolver la relación de muchos a muchos.... Agrupaba ambos conceptos
 * No es buena idea manejar los status como cadenas. Es propenso a errores. Los enteros son mejores pero son difíciles de mantener
+* Los constructores con parámetros NO necesitan recibir todos los parámetros, si hay valores que no son importantes para el problema o que no dependen del usuario entonces NO se incluyen en los parámetros el constructor
