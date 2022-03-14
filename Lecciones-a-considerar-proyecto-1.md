@@ -11,9 +11,16 @@
 1. * Comunicar información de forma escrita 
 
 ## Lecciones a aprender
+### Codificación
 * Los mapas no ordenados NO requieren recorrerse para buscar un elemento, esa es parte de la idea de tener un mapa
 * NO es necesario hacer gets y sets de todos los atributos, esto se puede hacer bajo demanda
 * Es mejor hacer cambios en el diseño que cambios en la codificación cuando el diseño ya se ha hecho
 * PropietarioPorMascota servía para resolver la relación de muchos a muchos.... Agrupaba ambos conceptos
 * No es buena idea manejar los status como cadenas. Es propenso a errores. Los enteros son mejores pero son difíciles de mantener
 * Los constructores con parámetros NO necesitan recibir todos los parámetros, si hay valores que no son importantes para el problema o que no dependen del usuario entonces NO se incluyen en los parámetros el constructor
+
+### Organización del código
+* Constructor con parámetros
+* Constructor sin parámetros
+* Métodos importantes
+* Gets/sets
