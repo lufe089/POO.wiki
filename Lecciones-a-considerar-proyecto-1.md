@@ -42,6 +42,7 @@ Por ejemplo, no se necesita un setId porque el Id es algo que no se podría camb
 * Es importante validar que los datos existan cuando se deben hacer asociaciones entre clases. Por ejemplo entre la mascota y el propietario
 * No es buena idea manejar los status como cadenas. Es propenso a errores. Los enteros son mejores pero son difíciles de mantener
 * Los constructores con parámetros NO necesitan recibir todos los parámetros, si hay valores que no son importantes para el problema o que no dependen del usuario entonces NO se incluyen en los parámetros el constructor
+* Siempre se le debe contar al usuario lo que se está haciendo. Por ejemplo si eliminaron un elemento se le debe informar al usuario, si no se pudo eliminar también. 
 
 ### Organización del código
 * Constructor con parámetros
