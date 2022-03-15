@@ -13,6 +13,10 @@
 ## Lecciones a aprender
 ### Codificación
 * Los mapas no ordenados NO requieren recorrerse para buscar un elemento, esa es parte de la idea de tener un mapa
+
+![image](https://user-images.githubusercontent.com/7156715/158272429-720bad09-3188-4c93-a76a-6268b7a607fb.png)
+
+
 * NO es necesario hacer gets y sets de todos los atributos, esto se puede hacer bajo demanda
 * Es mejor hacer cambios en el diseño que cambios en la codificación cuando el diseño ya se ha hecho
 * PropietarioPorMascota servía para resolver la relación de muchos a muchos.... Agrupaba ambos conceptos
