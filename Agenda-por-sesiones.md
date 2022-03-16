@@ -1,3 +1,14 @@
+# Sesión 16 - Ejercicio práctico de herencia y polimorfismo disponible en:
+
+
+# Sesión 15 - Herencia y poliformismo
+
+# Sesión 14 - Sustentaciones proyectos y elaboración taller de debugger
+
+# Sesión 13- Entorno de Clion - Cmake y uso de debugger
+
+# Sesión 12 - Avances de proyecto
+
 # Sesion 11 - Repaso GIT y Github  && Containers - Listas, sets, mapas, vectors
 ## Objetivos: 
 * Resumir los aspectos más importantes de Git y Github
