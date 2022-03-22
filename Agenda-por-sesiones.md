@@ -1,5 +1,27 @@
-# Sesión 16 - Ejercicio práctico de herencia y polimorfismo disponible en:
+# Sesión 17 - Revisión ejercicio práctico - conceptos: sobreescritura, sobrecarga y clases abstractas
 
+## Requerimientos funcionales 
+En grupos de máximo 4 personas consultar y explicar los siguientes conceptos:
+* **Grupo 1 , Grupo 2 y Grupo 3:** Sobreescritura
+* **Grupo 4, Grupo 5, Grupo 6:** Sobrecarga
+* **Grupo 7, Grupo 8, Grupo 9:** Clases abstractas
+
+Para cada concepto debe explicar:
+* Qué es
+* Cuáles son sus características principales
+* Cuándo es útil
+* Dar un ejemplo que no sea código
+* Mostrar un ejemplo que sí sea código. 
+
+## Requerimientos no funcionales
+* Tienen 60 minutos en total de preparación
+* Cada grupo tiene 8 minutos para presentar los conceptos
+* Deben usar Minecraft para preparar la presentación
+
+
+# Sesión 16 - Ejercicio práctico de herencia y polimorfismo:
+Ruta ejercicio: https://github.com/lufe089/POO/tree/main/Ejercicios/Codificacion/HerenciaPolimorfismoFigGeometricas
+Elaboraci'on de diseño y codigo fuente ejercicio de Figuras geométricas: cuadrado, réctangulo  y círculo que usa herencia y polimorfismo. 
 
 # Sesión 15 - Herencia y poliformismo
 
