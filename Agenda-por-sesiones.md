@@ -2,14 +2,16 @@
 * Resumen conceptos: clases abstractas, sobrecarga, sobreescritura
 * Quiz
 * Ejercicio:
-
-Mejorar el ejercicio de figuras geométricas para:
-* Escoja un compañero con el que quiera compartir el código diferente al original 
+**Entrega el 28 de marzo 11:55 pm**
+Mejoras al ejercicio de figuras geométricas para:
+>Escoja otro equipo con el que quiera compartir el código. Use el código del otro equipo y sobre ese código haga las siguientes modificaciones:
 * Declarar figura geométrica como una clase abstracta. Identifique cuales métodos deberían ser virtuales puros
-* Uso de sobrecarga: agregue un nuevo método que use permita dibujar la figura para que reciba un color. Use ese color para pintar la figura geométrica. 
-* Agregue una nueva Figura geométrica a su programa
-* Piense en una estrategia para evitar duplicidad de código 
-* Suba ese  código a su repositorio
+* Usar sobrecarga: agregue un nuevo método que use permita dibujar la figura para que reciba un color. Use ese color para pintar la figura geométrica. Piense en una estrategia para evitar duplicidad de código 
+* Agregar un nuevo tipo de Figura geométrica: ejm paralelogramo, trapecio, triangulo rectangulo, etc. Probar que funcione
+* Verifique la calidad del código y corrija los errores. En Clion code->inspect code
+* Suba ese código a su repositorio y suba el link a brightspace ( Uno por equipo)
+
+**Nota** Puede hacer mejoras en el código que tomó de referencia del otro equipo como por ejemplo mejorar nombre de variables y de métodos, pero no puede hacer cambios en la lógica del programa que ya existe, debe respetar el diseño e implementación que hicieron sus compañeros
 
 
 
