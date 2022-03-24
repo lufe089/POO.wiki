@@ -4,8 +4,13 @@
 * Ejercicio:
 
 Mejorar el ejercicio de figuras geométricas para:
+* Escoja un compañero con el que quiera compartir el código diferente al original 
 * Declarar figura geométrica como una clase abstracta. Identifique cuales métodos deberían ser virtuales puros
-* Uso de sobrecarga: agregue un método que permita dibujar la figura para que reciba un color. 
+* Uso de sobrecarga: agregue un nuevo método que use permita dibujar la figura para que reciba un color. Use ese color para pintar la figura geométrica. 
+* Agregue una nueva Figura geométrica a su programa
+* Piense en una estrategia para evitar duplicidad de código 
+* Suba ese  código a su repositorio
+
 
 
 # Sesión 17 - Revisión ejercicio práctico - conceptos: sobreescritura, sobrecarga y clases abstractas
