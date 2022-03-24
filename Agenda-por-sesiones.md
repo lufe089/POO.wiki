@@ -1,3 +1,13 @@
+# Sesión 18 - Presentación sobreescritura - repaso conceptos - ejercicio
+* Resumen conceptos: clases abstractas, sobrecarga, sobreescritura
+* Quiz
+* Ejercicio:
+
+Mejorar el ejercicio de figuras geométricas para:
+* Declarar figura geométrica como una clase abstracta. Identifique cuales métodos deberían ser virtuales puros
+* Uso de sobrecarga: agregue un método que permita dibujar la figura para que reciba un color. 
+
+
 # Sesión 17 - Revisión ejercicio práctico - conceptos: sobreescritura, sobrecarga y clases abstractas
 
 ## Requerimientos funcionales 
