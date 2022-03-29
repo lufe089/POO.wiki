@@ -1,3 +1,6 @@
+# Sesion 19 - Ejercicio práctico
+[Ejercicio](https://github.com/lufe089/POO/blob/main/Ejercicios/Codificacion/HerenciaPolmorfismoEmpleados/ejercicioPolimorfismoHerenciaEmpleados.pdf)
+
 # Sesión 18 - Presentación sobreescritura - repaso conceptos - ejercicio
 * Resumen conceptos: clases abstractas, sobrecarga, sobreescritura
 * Quiz
