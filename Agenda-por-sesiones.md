@@ -1,3 +1,7 @@
+# Sesión 21 - Corrección parcial e introducción al manejo de excepciones
+
+# Sesión 20 - Parcial
+
 # Sesion 19 - Ejercicio práctico
 [Ejercicio](https://github.com/lufe089/POO/blob/main/Ejercicios/Codificacion/HerenciaPolmorfismoEmpleados/ejercicioPolimorfismoHerenciaEmpleados.pdf)
 
