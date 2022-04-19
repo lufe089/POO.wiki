@@ -1,5 +1,6 @@
 # Sesion 22 - Migración a Python
 Vincularse a este proyecto: https://classroom.github.com/a/8cU9INBY
+
 Descargar Pycharm Version Community
 
 # Sesión 21 - Corrección parcial e introducción al manejo de excepciones
