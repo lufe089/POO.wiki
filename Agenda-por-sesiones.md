@@ -1,7 +1,8 @@
 # Sesion 22 - Migración a Python
-Vincularse a este proyecto: https://classroom.github.com/a/8cU9INBY
-Descargar Pycharm Version Community
-Referencia de python: https://wiki.python.org/moin/BeginnersGuide
+* Vincularse a este proyecto: https://classroom.github.com/a/8cU9INBY
+* Descargar e instalar Pycharm Version Community
+* Clonar el repo en su pc local
+> Referencia de python: https://wiki.python.org/moin/BeginnersGuide
 
 # Sesión 21 - Corrección parcial e introducción al manejo de excepciones
 
