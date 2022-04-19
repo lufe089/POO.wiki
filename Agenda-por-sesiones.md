@@ -1,3 +1,6 @@
+# Sesion 22 - Migración a Python
+Vincularse a este proyecto: https://classroom.github.com/a/8cU9INBY
+
 # Sesión 21 - Corrección parcial e introducción al manejo de excepciones
 
 # Sesión 20 - Parcial
