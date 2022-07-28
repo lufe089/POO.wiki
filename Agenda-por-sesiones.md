@@ -8,7 +8,7 @@
 * Presentación de tarea "Git" 
 
 # Sesión 2
-* https://www.computerweekly.com/es/definicion/Gestion-de-la-configuracion#:~:text=La%20gestión%20de%20la%20configuración%20se%20basa%20en%20técnicas%20programáticas,de%20programación%20imperativas%20o%20declarativas.
+* [Artículo sobre gestión de configuración](https://www.computerweekly.com/es/definicion/Gestion-de-la-configuracion#:~:text=La%20gestión%20de%20la%20configuración%20se%20basa%20en%20técnicas%20programáticas,de%20programación%20imperativas%20o%20declarativas)
 * La ingeniería de software y las diferentes etapas del ciclo de vida. 
 * Introducción a sistemas de gestión de versiones - Git
 * Presentación Github classroom y asignación tarea de curso de Git y Github
