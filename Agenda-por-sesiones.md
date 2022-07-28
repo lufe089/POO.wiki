@@ -12,6 +12,7 @@
 * La ingeniería de software y las diferentes etapas del ciclo de vida. 
 * Introducción a sistemas de gestión de versiones - Git
 * Presentación Github classroom y asignación tarea de curso de Git y Github
+* [Asignación] (https://classroom.github.com/a/qCsqplwx)
 
 
 # Sesión 1
