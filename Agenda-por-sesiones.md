@@ -6,7 +6,7 @@ Tarea para la siguiente semana
 * Hacer los siguientes ejercicios de HackerRank. Hacer un documento con las imágenes que muestren los cuatro retos terminados. Subir el documento a brightspace: 
    * [Input and output:] (https://www.hackerrank.com/challenges/cpp-input-and-output/problem?isFullScreen=true)
    * [Arrays introduction:] (https://www.hackerrank.com/challenges/arrays-introduction/problem?isFullScreen=true)
-   * [Variabled sized arrays - usa clase vector] (https://www.hackerrank.com/challenges/cpp-input-and-output/problem?isFullScreen=true)
+   * [Variabled sized arrays - usa clase vector] (https://www.hackerrank.com/challenges/variable-sized-arrays/problem?isFullScreen=true)
    * [Classes introduction:] (https://www.hackerrank.com/challenges/c-tutorial-class/problem?isFullScreen=true)
  
 
