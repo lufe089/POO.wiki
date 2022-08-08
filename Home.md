@@ -5,6 +5,12 @@
 * 20% Parcial
 * 10% Ensayo - trabajos escritos
 
+# Cohortes
+* Martes 30 de agosto del 2022
+* Martes 11 de octubre del 2022
+* Martes 22 de noviembre del 2022
+
+
 # Syllabus
 [Syllabus](https://github.com/lufe089/POO/blob/main/Documentos/Syllabus.pdf)
 
