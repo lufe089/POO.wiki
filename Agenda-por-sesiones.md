@@ -3,6 +3,11 @@
 * [SCRUM] Participación en un daily meeting
 * [CLION y C++] Configurar el siguiente proyecto introductorio del github classroom - https://classroom.github.com/a/s6ApdLUl  Ejercicio torres de Niza
 
+Tarea para la siguiente clase:
+  Explorar todo el código fuente
+  Completar el menu del archivo main.cpp
+  Solucionar los FIXME y los TODOs del ejercicio
+
 # Sesión 4
 * Repaso de conceptos
 * Git repositorios remotos.
