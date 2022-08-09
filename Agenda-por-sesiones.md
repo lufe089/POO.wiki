@@ -1,15 +1,15 @@
-# Sesión 5
+# Sesión 5  | 9 de Agosto del 2022
+* [GIT] Eliminar archivos cuando han sido subidos al repositorio
 * [GIT] Gestión de conflictos cuando diferentes personas modifican el mismo archivo
-* [SCRUM] Participación en un daily meeting
-* [CLION y C++] Configurar el siguiente proyecto introductorio del github classroom - https://classroom.github.com/a/s6ApdLUl  Ejercicio torres de Niza
+* [ADMIN] Presentación del monitor
+* [SCRUM] Participación en un daily meeting, comentarios y reflexiones respecto a lo aprendido
 
 Tarea para la siguiente clase:
 
-  * Explorar todo el código fuente
-  * Completar el menu del archivo main.cpp
-  * Solucionar los FIXME y los TODOs del ejercicio
-  * Implementar los métodos imprimirPropietariosConParqueadero, imprimirUnPropietario, agregarPropiedad, agregarPropietario, relacionarPropietarioPropiedad
-  * Agregar un nuevo Propietario y una nueva propiedad.
+  * [CLION y C++] Configurar el siguiente proyecto introductorio del github classroom - https://classroom.github.com/a/s6ApdLUl  Ejercicio torres de Niza
+  * Clonar el repositorio en su pc local
+  * Abrir el proyecto en CLION
+  * Abrir el Readme del proyecto, en la parte final del readme hacerlas actividades relacionadas con la configuración de CLION para que el proyecto compile. 
 
 
 # Sesión 4
