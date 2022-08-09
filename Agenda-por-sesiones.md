@@ -8,6 +8,9 @@ Tarea para la siguiente clase:
   * Explorar todo el código fuente
   * Completar el menu del archivo main.cpp
   * Solucionar los FIXME y los TODOs del ejercicio
+  * Implementar los métodos imprimirPropietariosConParqueadero, imprimirUnPropietario, agregarPropiedad, agregarPropietario, relacionarPropietarioPropiedad
+  * Agregar un nuevo Propietario y una nueva propiedad.
+
 
 # Sesión 4
 * Repaso de conceptos
