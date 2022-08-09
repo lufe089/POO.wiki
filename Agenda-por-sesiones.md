@@ -1,5 +1,12 @@
-# Sesion 4
-* Git repositorios remotos. 
+# Sesión 5
+* [GIT] Gestión de conflictos cuando diferentes personas modifican el mismo archivo
+* [SCRUM] Participación en un daily meeting
+* [CLION y C++] Configurar el siguiente proyecto introductorio del github classroom - https://classroom.github.com/a/s6ApdLUl  Ejercicio torres de Niza
+
+# Sesión 4
+* Repaso de conceptos
+* Git repositorios remotos.
+* Gestión de conflictos cuando diferentes personas modifican diferentes archivos 
 
 Tarea para la siguiente semana
 * Leer [Artículo sobre gestión de configuración](https://www.computerweekly.com/es/definicion/Gestion-de-la-configuracion#:~:text=La%20gestión%20de%20la%20configuración%20se%20basa%20en%20técnicas%20programáticas,de%20programación%20imperativas%20o%20declarativas)
